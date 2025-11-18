@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <h1>
+  <a href="https://github.com/berdiyev1101" target="_blank" style="text-decoration: none; color: inherit;">
+    My GitHub Projects
+  </a>
+</h1>
+  <style>
+    {% csrf_token %}
+    body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      background-color: #f9f9f9;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    li {
+      margin: 15px 0;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    a {
+      text-decoration: none;
+      color: #007acc;
+    }
+
+    a:hover {
+      color: #004e8a;
+    }
+  </style>
+</head>
+<body>
+
+
+  <ul>
+    {% for github in githubs %}
+    <li><a href="{{github.url}}" target="_blank">{{github.title}}</a></li>
+    {% endfor %}
+  </ul>
+
+</body>
+</html>

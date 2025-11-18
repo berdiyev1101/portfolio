@@ -1,0 +1,25 @@
+{% load static %}
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>{% block title %}{% endblock title %}</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  {% include 'layout/style.html' %}
+
+</head>
+
+<body class="index-page">
+
+{% include 'components/navbar.html' %}
+{% block main %}
+{% endblock main %}
+{% include 'components/footer.html' %}
+{% include 'layout/script.html' %}
+
+</body>
+
+</html>

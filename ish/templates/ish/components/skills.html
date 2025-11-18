@@ -1,0 +1,36 @@
+<section id="skills" class="skills section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Skills</h2>
+        <p>Men Quyidagi Texnologiyalarni bilaman!</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row skills-content skills-animation">
+
+          <div class="col-lg-6">
+            {% for skill in skills1 %}
+            <div class="progress">
+              <span class="skill"><span>{{skill.title}}</span> <i class="val">{{skill.percent}}%</i></span>
+              <div class="progress-bar" role="progressbar" style="width: {{ skill.percent }}%;" aria-valuenow="{{ skill.percent }}" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+            {% endfor %}
+          </div>
+
+          <div class="col-lg-6">
+            {% for skill in skills2 %}
+            <div class="progress">
+              <span class="skill"><span>{{skill.title}}</span> <i class="val">{{skill.percent}}%</i></span>
+              <div class="progress-bar" role="progressbar" style="width: {{ skill.percent }}%;" aria-valuenow="{{ skill.percent }}" aria-valuemin="0" aria-valuemax="100"></div>
+
+            </div>
+            {% endfor %}
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>

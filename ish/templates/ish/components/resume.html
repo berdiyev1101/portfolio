@@ -1,0 +1,60 @@
+<section id="resume" class="resume section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Resume</h2>
+        <p> Yangi boshlayotgan, o‘z ustida ishlaydigan va o‘rganishga qiziqqan Dasturchi. Web dasturlash, Python hamda Django bilan ishlashga katta qiziqishga egaman. O‘zim mustaqil ravishda loyihalar ustida ishlayapman va yangi texnologiyalarni tezda o‘zlashtirishga harakat qilaman.</p>
+      </div>
+  <!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <h3 class="resume-title">University</h3>
+
+            <div class="resume-item pb-0">
+              <h4>{{educations.faculty}}</h4>
+              <p><em>{{educations.faculty_about}}</em></p>
+              <ul>
+                <li>Toshkent Shahar</li>
+                {% for person in me %}
+                <li>{{person.phone_number}}</li>
+                <li>{{person.email}}</li>
+                {% endfor %}
+              </ul>
+            </div>
+            <!-- Edn Resume Item -->
+
+            <h3 class="resume-title">Education</h3>
+            <div class="resume-item">
+              <h4>{{educations.coursework}}</h4>
+              <h5>{{educations.coursework_year}}</h5>
+              <p><em>{{educations.course_bias}}</em></p>
+              <p>{{educations.coursework_about}}</p>
+            </div><!-- Edn Resume Item -->
+
+
+
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <h3 class="resume-title">Professional Experience</h3>
+            <div class="resume-item">
+              <h4>{{educations.experience}}</h4>
+              <ul>
+                <li>{{educations.experience_about}}</li>
+                <li>{{educations.specialist}}</li>
+              </ul>
+            </div>
+            <!-- Edn Resume Item -->
+
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
